@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #caf0f8;
+        }
+
+        .hero h1 {
+            color: #023e8a;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .services {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            flex: 1;
+            min-width: 250px;
+            background: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hospital Management System</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Patients</a>
+    <a href="#">Doctors</a>
+    <a href="#">Appointments</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to City Hospital</h1>
+    <p>Providing Quality Healthcare Services</p>
+    <br>
+    <button>Book Appointment</button>
+</section>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Us</h2>
+        <p>
+            Our hospital provides advanced healthcare services with experienced
+            doctors, modern facilities, and 24/7 emergency support.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service-box">
+                <h3>Emergency Care</h3>
+                <p>24/7 emergency medical support.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Laboratory</h3>
+                <p>Modern diagnostic and testing facilities.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Pharmacy</h3>
+                <p>In-house pharmacy with all essential medicines.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Doctors</h2>
+        <ul>
+            <li>Dr. Ahmed Khan - Cardiologist</li>
+            <li>Dr. Sarah Ali - Pediatrician</li>
+            <li>Dr. Usman Sheikh - Orthopedic Surgeon</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Contact Information</h2>
+        <p>Email: info@cityhospital.com</p>
+        <p>Phone: +92 300 1234567</p>
+        <p>Address: Main Road, Karachi, Pakistan</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Hospital Management System. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
